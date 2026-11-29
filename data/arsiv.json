@@ -1,5 +1,27 @@
 [
  {
+  "tarih": "2026-11-29",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129.htm",
+  "mukerrer": [],
+  "genel": "29 Kasım 2026 tarihli Resmî Gazete'de Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlanarak büyükşehir sınırları içindeki yapılaşma, parsel büyüklükleri, ifraz ve tevhit işlemlerine ilişkin usul ve esaslar düzenlenmiştir.",
+  "maddeler": [
+   {
+    "bolum": "YÖNETMELİK",
+    "baslik": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129-1.htm",
+    "ozet": "Mersin Büyükşehir Belediyesi sınırları içerisindeki uygulama imar planı bulunan alanlarda yapılaşma, projelendirme ve denetim esasları belirlenmiştir. Düzenleme ile parsel genişlik ve derinlik standartları ile parselasyon, ifraz ve tevhit işlemlerine ilişkin şartlar ve kısıtlamalar düzenlenmektedir.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare"
+    ]
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "olusturma": "2026-11-29T08:17+03:00"
+ },
+ {
   "tarih": "2026-11-28",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128.htm",
