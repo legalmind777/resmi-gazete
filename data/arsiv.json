@@ -1,5 +1,393 @@
 [
  {
+  "tarih": "2026-12-04",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.htm",
+  "mukerrer": [],
+  "genel": "Resmî Gazete'nin bugünkü sayısında gümrük denetimlerinde yapay zekâ ve ileri veri analitiği kullanımını da kapsayan sonradan kontrol süreçleri ile TOKİ sosyal konutlarının süreli tahsisine ilişkin usul ve esaslar düzenlenmiştir. Ayrıca orman izinleri ve hayvan nakillerindeki sürelere dair yönetmelik değişiklikleri ile çok sayıda siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararları yayımlanmıştır.",
+  "maddeler": [
+   {
+    "bolum": "ATAMA KARARLARI",
+    "baslik": "Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-1.pdf",
+    "ozet": "Hâkimler ve Savcılar Kuruluna ait atama kararları yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "HÂKİMLER VE SAVCILAR KURULU KARARLARI",
+    "baslik": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-2.pdf",
+    "ozet": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 tarihli ve 1715 sayılı kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "HÂKİMLER VE SAVCILAR KURULU KARARLARI",
+    "baslik": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-3.pdf",
+    "ozet": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 tarihli ve 1716 sayılı kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-4.htm",
+    "ozet": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliği'nin geçici 1 inci ve 62 nci maddelerindeki süreler 31/12/2026 tarihinden 31/12/2028 tarihine uzatılmıştır. Hayvan nakliyesi faaliyetinde bulunan kişi ve kurumları etkilemektedir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-5.htm",
+    "ozet": "Gümrük denetimlerinde ileri veri analitiği teknikleri (yapay zekâ, makine öğrenmesi vb.), ikincil kontrol, riskli kişi veya işlem kriterleri ve sonradan kontrol süreçleri yeniden düzenlenmiştir. Dış ticaret işlemi yapan mükellefleri ve gümrük idarelerini etkilemektedir.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "Ticaret",
+     "Vergi",
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-6.htm",
+    "ozet": "TOKİ mülkiyetinde veya tasarrufunda bulunan sosyal konutların 3 yıllık süreli tahsisine, başvuru ve hak sahipliği koşullarına, hane halkı gelir tespitine ve konut yönetimine dair usul ve esaslar belirlenmiştir. Sosyal konut başvurusu yapacak vatandaşları ilgilendirmektedir.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-7.htm",
+    "ozet": "Devlet ormanlarında arkeolojik kazı, su ürünleri üretimi, yer altı depolama ve ilgili geçici tesislere yönelik izin süreçleri, tanımlar ve heyet incelemesi usulleri değiştirilmiştir. Orman alanlarında tesis kurmak isteyen gerçek ve tüzel kişileri etkilemektedir.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "KURUL KARARLARI",
+    "baslik": "Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-8.pdf",
+    "ozet": "Enerji Piyasası Düzenleme Kurulunun muhtelif konulara ilişkin 5 adet kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare",
+     "Ekonomi"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-9.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-10.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-11.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-12.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-13.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-14.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-15.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-16.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-17.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-18.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-19.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-20.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-21.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-22.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-23.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-24.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-25.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-26.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-27.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-28.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-29.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-30.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-31.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-32.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-33.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   },
+   {
+    "bolum": "ANAYASA MAHKEMESİ KARARLARI",
+    "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-34.pdf",
+    "ozet": "Bir siyasi partinin mali denetimine ilişkin Anayasa Mahkemesi kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Anayasa"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-04T08:25+03:00"
+ },
+ {
   "tarih": "2026-12-03",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203.htm",
