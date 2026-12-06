@@ -1,5 +1,39 @@
 [
  {
+  "tarih": "2026-12-06",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206.htm",
+  "mukerrer": [],
+  "genel": "Günün Resmî Gazete sayısında yargı uygulamasını veya geniş kitleleri doğrudan etkileyen yüksek önemde bir kanun veya Cumhurbaşkanlığı kararnamesi yer almamaktadır. Yayımlanan düzenlemeler, Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esasları ile Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinden ibarettir.",
+  "maddeler": [
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığı Çalışma Usul ve Esasları Hakkında Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-1.htm",
+    "ozet": "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının teşkilat yapısı, görev, yetki, sorumlulukları ve çalışma usul ve esasları düzenlenmiş; 17/4/1995 tarihli eski yönetmelik yürürlükten kaldırılmıştır. Düzenleme, Bakanlık birimlerini, Başkanlık personelini, dış politika alanında araştırma ve proje yürüten paydaşları ve staj yapacak öğrencileri ilgilendirmektedir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-2.htm",
+    "ozet": "Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim Enstitüsünde yürütülen lisansüstü eğitim-öğretim programlarına ve öğrenci kabul süreçlerine ilişkin usul ve esaslar düzenlenmiştir. Düzenleme, anılan enstitüye başvuracak adayları, lisansüstü öğrencileri ve akademik personeli etkilemektedir.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "Eğitim",
+     "İdare"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-06T08:16+03:00"
+ },
+ {
   "tarih": "2026-12-05",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205.htm",
