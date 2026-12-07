@@ -1,5 +1,40 @@
 [
  {
+  "tarih": "2026-12-07",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207.htm",
+  "mukerrer": [],
+  "genel": "7 Aralık 2026 tarihli Resmî Gazete'de avukatları ve genel hukuk uygulamasını ilgilendiren önemli bir mevzuat değişikliği veya yargı kararı yer almamaktadır. Yayımlanan düzenlemeler yalnızca Anadolu Üniversitesi ve Selçuk Üniversitesi bünyesindeki uygulama ve araştırma merkezlerinin teşkilat ve idari işleyişine ilişkin yönetmelik değişikliklerini içermektedir.",
+  "maddeler": [
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-1.htm",
+    "ozet": "Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezinin sertifika tanımı, faaliyet alanları ile müdür yardımcısı ve Yönetim Kurulunun teşekkülüne ilişkin kurallar yeniden düzenlenmiş, bazı maddeler yürürlükten kaldırılmıştır.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare",
+     "Eğitim"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Selçuk Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-2.htm",
+    "ozet": "Selçuk Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezinin Danışma Kurulunun üye yapısı, üyelerin görev süresi, toplanma usulü ve tavsiye niteliğindeki görevleri yeniden belirlenmiştir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare",
+     "Eğitim"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-07T08:27+03:00"
+ },
+ {
   "tarih": "2026-12-06",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206.htm",
