@@ -1,5 +1,38 @@
 [
  {
+  "tarih": "2026-12-08",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208.htm",
+  "mukerrer": [],
+  "genel": "8 Aralık 2026 tarihli Resmî Gazete'de genel hukuki etkiye sahip veya yüksek önem taşıyan bir düzenleme yayımlanmamıştır. Günün bülteninde yalnızca iki üniversitenin yönetmeliklerinde yapılan idari değişiklikler yer almaktadır.",
+  "maddeler": [
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
+    "ozet": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde yapılan değişiklikle, tez izleme komitesi toplantılarının çevrimiçi yapılabilmesi imkanı getirilmiş, lisans son sınıf öğrencilerinin başvuru koşulları ile yatay geçiş süreçlerine ilişkin esaslar yeniden düzenlenmiştir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "dusuk",
+    "etiketler": [
+     "Eğitim"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm",
+    "ozet": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinin 15 inci maddesinin birinci fıkrasının (e) bendi yürürlükten kaldırılmıştır.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "dusuk",
+    "etiketler": [
+     "Eğitim"
+    ]
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "olusturma": "2026-12-08T08:18+03:00"
+ },
+ {
   "tarih": "2026-12-07",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207.htm",
