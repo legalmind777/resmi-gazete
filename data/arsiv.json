@@ -1,5 +1,51 @@
 [
  {
+  "tarih": "2026-12-09",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.htm",
+  "mukerrer": [],
+  "genel": "Bugünkü Resmî Gazete'de avukatlık ve genel yargı pratiğini doğrudan etkileyen önemli bir mevzuat değişikliği yer almamaktadır. Sayıda yalnızca üniversite hastanelerine yönelik bir dış hibe anlaşması başlığı, bir üniversite araştırma merkezi yönetmeliği ile metni bulunmayan bir Danıştay kararı başlığı bulunmaktadır.",
+  "maddeler": [
+   {
+    "bolum": "MİLLETLERARASI ANDLAŞMA",
+    "baslik": "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf",
+    "ozet": "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine ilişkin olarak Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması yayımlanmış olup metin detayı verilmemiştir.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "Sağlık",
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİK",
+    "baslik": "İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm",
+    "ozet": "İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezinin amaçları, faaliyet alanları, yönetim organları ve çalışma usulleri düzenlenmiştir; ilgili üniversite personeli ve öğrencilerini kapsamaktadır.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "Eğitim",
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "DANIŞTAY KARARI",
+    "baslik": "Danıştay Dördüncü Dairesine Ait Karar",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-3.pdf",
+    "ozet": "Danıştay Dördüncü Dairesine ait bir karar başlığı Resmî Gazete'de yer almış ancak kararın metnine ve içeriğine yer verilmemiştir.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-09T20:55+03:00"
+ },
+ {
   "tarih": "2026-12-08",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208.htm",
