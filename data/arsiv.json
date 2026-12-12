@@ -1,5 +1,87 @@
 [
  {
+  "tarih": "2026-12-12",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212.htm",
+  "mukerrer": [],
+  "genel": "Resmî Gazete'nin bu sayısında eğitim güvenliğine ilişkin bir Cumhurbaşkanlığı genelgesi, Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği değişikliği, EPDK ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararları ile Danıştay kararı yer almaktadır. Yayımlanan metinlerin ayrıntılı içerikleri sunulmadığından düzenlemelere dair detaylı bilgi bulunmamaktadır.",
+  "maddeler": [
+   {
+    "bolum": "CUMHURBAŞKANI KARARI",
+    "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
+    "ozet": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna ait boş kadrolarda değişiklik yapılmasına karar verilmiştir.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "GENELGE",
+    "baslik": "Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf",
+    "ozet": "Eğitim süreçlerinin güvenliğinin sağlanmasına yönelik 2026/15 sayılı Cumhurbaşkanlığı Genelgesi yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "Eğitim",
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "TEBLİĞLER",
+    "baslik": "Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf",
+    "ozet": "Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde (SUT) değişiklik yapılmasına dair tebliğ yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "Sosyal Güvenlik",
+     "Sağlık"
+    ]
+   },
+   {
+    "bolum": "TEBLİĞLER",
+    "baslik": "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf",
+    "ozet": "Sağlık Hizmetleri Fiyatlandırma Komisyonu tarafından alınan karar yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "Sağlık",
+     "Sosyal Güvenlik"
+    ]
+   },
+   {
+    "bolum": "KURUL KARARLARI",
+    "baslik": "Enerji Piyasası Düzenleme Kurulunun 10/12/2026 Tarihli ve 15111, 15114 ve 15115 Sayılı Kararları",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-5.pdf",
+    "ozet": "Enerji Piyasası Düzenleme Kurulunun 10/12/2026 tarihli ve 15111, 15114 ve 15115 sayılı kararları yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare",
+     "Ekonomi"
+    ]
+   },
+   {
+    "bolum": "DANIŞTAY KARARI",
+    "baslik": "Danıştay Yedinci Dairesine Ait Karar",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-6.pdf",
+    "ozet": "Danıştay Yedinci Dairesine ait yargı kararı yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare",
+     "Vergi"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-12T22:40+03:00"
+ },
+ {
   "tarih": "2026-12-11",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211.htm",
