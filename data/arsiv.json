@@ -1,5 +1,76 @@
 [
  {
+  "tarih": "2026-12-13",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213.htm",
+  "mukerrer": [],
+  "genel": "13 Aralık 2026 tarihli Resmî Gazete'de, terörle mücadele ve malvarlığının dondurulmasına ilişkin BMGK kararları çerçevesinde liste değişikliği ile ÖTV Kanununa ekli bazı malların asgari maktu vergi tutarlarının yeniden belirlenmesine dair Cumhurbaşkanı kararları yayımlanmıştır. Ayrıca Cumhurbaşkanlığına vekâlet işlemi, üniversite lisansüstü eğitim yönetmeliği ve ulusal meslek standartları tebliğinde değişiklikler yer almaktadır.",
+  "maddeler": [
+   {
+    "bolum": "CUMHURBAŞKANI KARARLARI",
+    "baslik": "Birleşmiş Milletler Güvenlik Konseyinin 1267 (1999), 1988 (2011), 1989 (2011) ve 2253 (2015) Sayılı Kararlarıyla Listelenen Kişi, Kuruluş veya Organizasyonların Tasarrufunda Bulunan Malvarlığının Dondurulması Hakkındaki 30/9/2013 Tarihli ve 2013/5428 Sayılı Bakanlar Kurulu Kararının Eki (1) Sayılı Listede Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12128)",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-1.pdf",
+    "ozet": "Birleşmiş Milletler Güvenlik Konseyi kararlarıyla listelenen kişi, kuruluş veya organizasyonların tasarrufunda bulunan malvarlığının dondurulmasına ilişkin 2013/5428 sayılı Kararın eki (1) sayılı listede değişiklik yapılmıştır.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "İdare",
+     "Ceza"
+    ]
+   },
+   {
+    "bolum": "CUMHURBAŞKANI KARARLARI",
+    "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf",
+    "ozet": "4760 sayılı Özel Tüketim Vergisi Kanununa ekli (III) sayılı listenin (A) cetvelinde yer alan bazı mallara uygulanacak asgari maktu vergi tutarları yeniden belirlenmiştir.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "Vergi",
+     "Ekonomi"
+    ]
+   },
+   {
+    "bolum": "CUMHURBAŞKANLIĞINA VEKÂLET ETME İŞLEMİ",
+    "baslik": "Cumhurbaşkanlığına, Cumhurbaşkanı Yardımcısı Cevdet YILMAZ’ın Vekâlet Etmesine Dair Tezkere",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-3.pdf",
+    "ozet": "Cumhurbaşkanlığına, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın vekâlet etmesine ilişkin tezkere yayımlanmıştır.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "Anayasa",
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİK",
+    "baslik": "İstanbul Medeniyet Üniversitesi Lisansüstü Eğitim Enstitüsü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-4.htm",
+    "ozet": "İstanbul Medeniyet Üniversitesi Lisansüstü Eğitim Enstitüsü bünyesindeki ders ekleme usulleri, tezsiz ve bütünleşik yüksek lisans esasları yeniden düzenlenmiş; ayrıca doğum yapan lisansüstü öğrencilere azami süreden sayılmayan iki dönem ek süre hakkı tanınmıştır.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare",
+     "Eğitim"
+    ]
+   },
+   {
+    "bolum": "TEBLİĞ",
+    "baslik": "Ulusal Meslek Standartlarına Dair Tebliğde Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/14)",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-5.htm",
+    "ozet": "Ulusal Meslek Standartlarına Dair Tebliğin Ek-6, Ek-7, Ek-8, Ek-9 ve Ek-10 eklerinde yer alan standartlar değiştirilmiştir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "orta",
+    "etiketler": [
+     "İdare",
+     "İş"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-13T22:05+03:00"
+ },
+ {
   "tarih": "2026-12-12",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212.htm",
