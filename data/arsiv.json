@@ -1,5 +1,39 @@
 [
  {
+  "tarih": "2026-12-20",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220.htm",
+  "mukerrer": [],
+  "genel": "Resmî Gazete'nin bugünkü sayısında yargı ve meslek pratiğini doğrudan etkileyen kanun veya yargısal kararlar yer almamış olup sınırlı sayıda yönetmelik değişikliği yayımlanmıştır. Yapılan düzenlemelerle hafif çelik binalara ilişkin yönetmelikteki bazı hükümler ertelenmiş ve bir üniversitenin lisansüstü eğitim kuralları güncellenmiştir.",
+  "maddeler": [
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-1.htm",
+    "ozet": "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelik'in 5 inci maddesinde yer alan tarih 1/1/2028 olarak ertelenmiş ve yönetmelik eki değiştirilmiştir. Düzenleme yapı ve inşaat sektöründeki ilgilileri etkilemektedir.",
+    "yururluk": "1, 3 ve 4 üncü maddeleri yayımı tarihinde; 2 nci maddesi 1/1/2028 tarihinde",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-2.htm",
+    "ozet": "Kahramanmaraş Sütçü İmam Üniversitesi lisansüstü programlarında danışman kontenjanları, ders tekrarı, yüksek lisans ve doktora tez savunması için bilimsel yayın şartları yeniden düzenlenmiş; ayrıca doğum yapan kadın öğrencilere azami süreden sayılmayan iki dönem ek süre hakkı tanınmıştır.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare",
+     "Eğitim"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-20T13:08+03:00"
+ },
+ {
   "tarih": "2026-12-19",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219.htm",
