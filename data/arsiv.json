@@ -1,5 +1,41 @@
 [
  {
+  "tarih": "2026-12-21",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221.htm",
+  "mukerrer": [],
+  "genel": "Resmî Gazete'nin bugünkü sayısında yargı, ceza, vergi veya ekonomi gibi alanlarda geniş etkili genel düzenlemeler bulunmamaktadır. Yalnızca Ağrı İbrahim Çeçen Üniversitesi ve Karadeniz Teknik Üniversitesi bünyesindeki eğitim-öğretim ve araştırma merkezine ilişkin kurum içi yönetmelikler yayımlanmıştır.",
+  "maddeler": [
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221-1.htm",
+    "ozet": "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim Enstitüsünde yürütülen tezli ve tezsiz yüksek lisans, doktora ile sanatta yeterlik programlarına, sınavlara ve program açma usullerine ilişkin esaslar düzenlenmiştir. Düzenleme, enstitü bünyesinde lisansüstü öğrenim gören öğrencileri ve ilgili öğretim elemanlarını etkilemektedir.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare",
+     "Eğitim"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221-2.htm",
+    "ozet": "Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezinin (METAM) amaçları, faaliyet alanları, yönetim organları ve çalışma şekli belirlenmiştir. Merkez, tıbbi cihaz ve araç gereç üretimi ile Ar-Ge faaliyetlerinde bulunacak üniversite personelini ve ilgili sektörel paydaşları kapsamaktadır.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare",
+     "Sağlık",
+     "Eğitim"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-21T14:49+03:00"
+ },
+ {
   "tarih": "2026-12-20",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220.htm",
