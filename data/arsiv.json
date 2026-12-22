@@ -1,5 +1,54 @@
 [
  {
+  "tarih": "2026-12-22",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.htm",
+  "mukerrer": [],
+  "genel": "22 Aralık 2026 tarihli Resmî Gazete'de Ulusal Gıda Referans Laboratuvar Müdürlüğü personel istihdam şartlarında değişiklik yapılmıştır. Ayrıca engelli bireylerin sınav ve kontenjan sağlık şartlarına dair yönetmelikte ile beşeri tıbbi ürünlerin fiyatlandırılmasına ilişkin tebliğde yeni düzenlemeler yayımlanmıştır.",
+  "maddeler": [
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Ulusal Gıda Referans Laboratuvar Müdürlüğünün Görev Yetki ve Sorumlulukları ile Çalışma Usul ve Esaslarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-1.htm",
+    "ozet": "Ulusal Gıda Referans Laboratuvar Müdürlüğünde müdür, müdür yardımcısı ve bölüm sorumlusu olarak atanma ile teknik ve sağlık personeli istihdamına ilişkin mezun olunması gereken lisans bölümleri ve aranacak laboratuvar tecrübe süreleri yeniden düzenlenmiştir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare",
+     "Sağlık"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm",
+    "ozet": "Engelli bireylerin sınav uygulamaları ve engelli kontenjanlarındaki sağlık şartlarına ilişkin 'düzeltilmiş' ibareleri kaldırılmış, bedensel ve görme engeli şartları ile %40 ve üzeri süreğen işitme engeline dair hükümler ve ilgili ekler yeniden düzenlenmiştir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "orta",
+    "etiketler": [
+     "Eğitim",
+     "İdare",
+     "Sağlık"
+    ]
+   },
+   {
+    "bolum": "TEBLİĞ",
+    "baslik": "Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm",
+    "ozet": "Beşeri tıbbi ürünlerin fiyatlandırılmasında en düşük fabrika çıkış fiyatının bulunduğu kaynak ülkeler üzerinden aritmetik ortalama ve etkin madde birim fiyatı hesaplama yöntemi ile 2026 yılı gerçek kaynak fiyat başvurularına ilişkin geçiş hükümleri belirlenmiştir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "orta",
+    "etiketler": [
+     "Sağlık",
+     "İdare",
+     "Ekonomi"
+    ]
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "olusturma": "2026-12-22T14:36+03:00"
+ },
+ {
   "tarih": "2026-12-21",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221.htm",
