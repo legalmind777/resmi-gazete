@@ -1,5 +1,142 @@
 [
  {
+  "tarih": "2026-12-26",
+  "sayi": "",
+  "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226.htm",
+  "mukerrer": [],
+  "genel": "26 Aralık 2026 tarihli Resmî Gazete'de yargılama süreçlerini ve avukatlık pratiğini doğrudan ilgilendiren 2027 yılı Bilirkişilik Asgari Ücret Tarifesi, HMK Gider Avansı Tarifesi ve HMK Tanık Ücret Tarifesi yayımlanmıştır. Ayrıca kamulaştırılmaksızın ağaçlandırılan özel mülkiyetteki taşınmazların takasına ilişkin Orman Kanunu Ek 15. Madde Yönetmeliği ile kentsel dönüşüm yardımlarına dair Cumhurbaşkanı Kararı yürürlüğe girmiştir.",
+  "maddeler": [
+   {
+    "bolum": "CUMHURBAŞKANI KARARI",
+    "baslik": "İzmir İlinde Yürütülecek Kentsel Dönüşüm Uygulamaları Kapsamında Yapım İçin Yardım Verilmesine İlişkin Karar (Karar Sayısı: 12170)",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-1.pdf",
+    "ozet": "İzmir ilinde yürütülecek kentsel dönüşüm uygulamaları kapsamında hak sahiplerine yapım için yardım verilmesine ilişkin usul ve esaslar düzenlenmiştir.",
+    "yururluk": "",
+    "onem": "yuksek",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "ATAMA KARARI",
+    "baslik": "Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/442)",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-2.pdf",
+    "ozet": "Cumhurbaşkanlığı tarafından kamu görevine atama kararı gerçekleştirilmiştir.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "6831 Sayılı Orman Kanununun Ek 15 inci Maddesinin Uygulanmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-3.htm",
+    "ozet": "31/12/2017'den önce kamulaştırılmaksızın ağaçlandırılan özel mülkiyetteki taşınmazlardan orman olarak kullanılmasında yarar görülenlerin kamuya devri karşılığında ilgililere 2/B veya Hazine taşınmazı verilmesine ilişkin usul ve esaslar belirlenmiştir.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Sayıştay Denetçi Yardımcılığı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-4.htm",
+    "ozet": "Sayıştay denetçi yardımcısı adayları ile denetçi yardımcılarının eğitim hedefleri, ders programları, yabancı dil muafiyeti ve yeterlik sınavı başarı değerlendirme esaslarında değişiklik yapılmıştır.",
+    "yururluk": "",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "YÖNETMELİKLER",
+    "baslik": "Sayıştay Meslek Mensuplarının Yabancı Ülkelere Gönderilmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-5.htm",
+    "ozet": "Sayıştay meslek mensuplarının yabancı ülkelere gönderilmesinde aranan yabancı dil yeterlilik puan ve sınav şartları güncellenmiştir.",
+    "yururluk": "yayımı tarihinde",
+    "onem": "dusuk",
+    "etiketler": [
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "TEBLİĞLER",
+    "baslik": "2027 Yılı Bilirkişilik Asgari Ücret Tarifesi",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm",
+    "ozet": "Adli ve idari yargıda görevlendirilen bilirkişilere ödenecek ücretler, giderler, tüzel kişi bilirkişi ücreti (9.000 TL) ile ücretin artırılması veya indirilmesine ilişkin kurallar belirlenmiştir.",
+    "yururluk": "1/1/2027",
+    "onem": "yuksek",
+    "etiketler": [
+     "Hukuk Usulü",
+     "Ceza Usulü",
+     "İdare"
+    ]
+   },
+   {
+    "bolum": "TEBLİĞLER",
+    "baslik": "Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-7.htm",
+    "ozet": "Dava açılırken mahkeme veznesine yatırılacak gider avansı tutarı, taraf sayısının beş katı tutarında tebligat ücreti ile diğer iş ve işlemler için 700 TL olarak belirlenmiştir.",
+    "yururluk": "1/1/2027",
+    "onem": "yuksek",
+    "etiketler": [
+     "Hukuk Usulü"
+    ]
+   },
+   {
+    "bolum": "TEBLİĞLER",
+    "baslik": "Hukuk Muhakemeleri Kanunu Tanık Ücret Tarifesi",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-8.htm",
+    "ozet": "Hukuk davalarında tanığa kaybettiği zamanla orantılı olarak 170 ilâ 260 TL arasında ücret ödenmesi ve seyahat, konaklama ile beslenme giderlerinin karşılanması düzenlenmiştir.",
+    "yururluk": "1/1/2027",
+    "onem": "yuksek",
+    "etiketler": [
+     "Hukuk Usulü"
+    ]
+   },
+   {
+    "bolum": "TEBLİĞLER",
+    "baslik": "İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-9.htm",
+    "ozet": "Belediyeler, su idareleri ve il özel idareleri bünyesindeki içme suyu arıtma tesislerinde çalışacak personelin eğitim, sınav ve sertifikalandırılma süreçleri düzenlenmiştir.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare",
+     "Sağlık"
+    ]
+   },
+   {
+    "bolum": "KARARLAR",
+    "baslik": "Malvarlığının Dondurulması Kararı (Karar Sayısı: 2026/5)",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-10.pdf",
+    "ozet": "Hazine ve Maliye Bakanlığı tarafından malvarlığının dondurulmasına ilişkin karar verilmiştir.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare",
+     "Ekonomi"
+    ]
+   },
+   {
+    "bolum": "KARARLAR",
+    "baslik": "Malvarlığının Dondurulması Kararının Kaldırılması Kararı (Karar Sayısı: 2026/7)",
+    "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-11.pdf",
+    "ozet": "Hazine ve Maliye Bakanlığı tarafından daha önce alınmış olan bir malvarlığının dondurulması kararı kaldırılmıştır.",
+    "yururluk": "",
+    "onem": "orta",
+    "etiketler": [
+     "İdare",
+     "Ekonomi"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "olusturma": "2026-12-26T13:58+03:00"
+ },
+ {
   "tarih": "2026-12-25",
   "sayi": "",
   "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225.htm",
